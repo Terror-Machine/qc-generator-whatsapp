@@ -34,7 +34,7 @@
     "emoji-db": "github:Terror-Machine/emoji-db#master",
     "lru-cache": "^11.1.0",
     "runes": "^0.4.3",
-    "sharp": "^0.34.3"
+    "sharp": "^0.35.2"
   },
   "bugs": {
     "url": "https://github.com/Terror-Machine/qc-generator-whatsapp/issues"
